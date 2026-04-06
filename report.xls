@@ -1,0 +1,4961 @@
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=big5">
+<title>列印總表</title>
+<LINK href="http://crm.great-home.com.tw/css/site.css" type="text/css" rel="stylesheet">
+<LINK href="http://crm.great-home.com.tw/css/self/base.css" type="text/css" rel="stylesheet">
+<style type="text/css">
+<!--
+body {
+	SCROLLBAR-FACE-COLOR: #FCFECC; 
+	SCROLLBAR-HIGHLIGHT-COLOR: #F0F0F0; 
+	SCROLLBAR-SHADOW-COLOR: #048204; 
+	SCROLLBAR-3DLIGHT-COLOR: #FCFECC; 
+	SCROLLBAR-ARROW-COLOR: #048204; 
+	SCROLLBAR-TRACK-COLOR: #FFFFFF;
+	SCROLLBAR-DARKSHADOW-COLOR: #FCFECC;
+}
+#mateList .gray{color:#E0E0E0}
+td.A {
+	border-top: 1px solid #333333;
+	border-right: none;
+	border-bottom: none;
+	border-left: none;
+}
+table.A {
+	border-top: none;
+	border-right: 1px solid #333333;
+	border-bottom: 1px solid #000000;
+	border-left: 1px solid #333333;
+}
+.style36 {
+	color: #009900;
+	font-family: "標楷體";
+	font-weight: bold;
+	font-size: 36px;
+}
+.ImageCoverWrap {
+  cursor: pointer;
+  float: left;
+  margin: 0 0 0 10px;
+  width: 121px;
+  height: 94px;
+  position: relative;
+  border: 1px solid #c9c9c9;
+}
+.ImageCoverWrap .vrinfo {
+  /*width: 60px;
+  height: 20px;
+  background-color: #376db4;*/
+  color: #ffffff;
+  position: absolute;
+  right: 0;
+  top: 0px;
+  text-align: center;
+  vertical-align: baseline;
+  font-size: 95%;
+}
+-->
+</style>
+<link media=screen href="images/CRMtheme/01/css/font.css" type=text/css rel=stylesheet>
+<link media=screen href="css/style.css" type=text/css rel=stylesheet>
+<body>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+
+  <tr>
+	<td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+	  <tr>
+		<td colspan="3"><p align="center"><img src='http://crm.great-home.com.tw/images/print/I024a.jpg' width='68 ' height='48 ' align="absmiddle"><span class="style36">全國流通平台物件總表<!--流通DM物件--></span></p>
+<table width="100%"  border="0" cellspacing="0" cellpadding="2" style="font-size:12px">
+  <tr>
+    <td width="75%">印表日期：2026年3月24日</td>
+    <td width="25%">&nbsp;</td>
+  </tr>
+</table>
+<table width="100%" border="0" align="center" cellpadding="2" cellspacing="0" class="tablebg A" style="font-size:12px;line-height:18px ">
+      <TR class="listbg" style="color:#FFFFFF">
+        <TD class="A">案名</TD>
+        <TD class="A">地址</TD>
+        <TD class="A">型式</TD>
+        <TD class="A">類別</TD>
+        <TD class="A">總價</TD>
+        <TD class="A">登記坪</TD>
+        <TD class="A">主建物</TD>
+        <TD class="A">單價</TD>
+        <TD class="A">格局</TD>
+        <TD class="A">朝向</TD>
+        <TD class="A">樓層</TD>
+        <TD class="A">屋齡</TD>
+        <TD class="A">車位編號</TD>
+        <TD class="A">車位型式</TD>
+        <TD class="A">屋況</TD>
+        <TD class="A">開發店</TD>
+        <TD class="A">承辦人</TD>
+        <TD class="A">電話</TD>
+        <TD class="A">物件編號</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">富岡美透天&nbsp;</TD>
+        <TD class="A">台東市富岡街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">888 萬&nbsp;</TD>
+        <TD class="A">26.42 坪&nbsp;</TD>
+		<TD class="A">26.42 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 1廳 / 4衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">45.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林文哲&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04708&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市中心預售套房&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">588 萬&nbsp;</TD>
+        <TD class="A">12 坪&nbsp;</TD>
+		<TD class="A">12 坪&nbsp;</TD>
+		<TD class="A">49萬/坪</TD>
+        <TD class="A">1房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">5&nbsp;/&nbsp;5</TD>
+        <TD class="A">預售屋</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04707&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">建和買地送屋&nbsp;</TD>
+        <TD class="A">台東市青林段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">200 萬&nbsp;</TD>
+        <TD class="A">27.98 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">7.14萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04702&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">浙江好生活建地&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3424 萬&nbsp;</TD>
+        <TD class="A">85.6 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">39.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04699&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近太原路大L農地&nbsp;</TD>
+        <TD class="A">台東市東農段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">888 萬&nbsp;</TD>
+        <TD class="A">1133.84 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04690&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">公園雙面路建地&nbsp;</TD>
+        <TD class="A">台東市興安段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2695.04 萬&nbsp;</TD>
+        <TD class="A">168.44 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">15.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04688&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大地坪雙臨路別墅&nbsp;</TD>
+        <TD class="A">台東市更生北路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1980 萬&nbsp;</TD>
+        <TD class="A">56.23 坪&nbsp;</TD>
+		<TD class="A">52.26 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 3廳 / 3衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">22.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04685&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近馬偕店住&nbsp;</TD>
+        <TD class="A">台東市長沙街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1388 萬&nbsp;</TD>
+        <TD class="A">35.21 坪&nbsp;</TD>
+		<TD class="A">35.21 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 1廳 / 3衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">44.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04686&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">全新精緻兩房&nbsp;</TD>
+        <TD class="A">台東市中正路&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">833 萬&nbsp;</TD>
+        <TD class="A">22.31 坪&nbsp;</TD>
+		<TD class="A">13.53 坪&nbsp;</TD>
+		<TD class="A">37.32萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;5</TD>
+        <TD class="A">0.5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04682&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近美術館雅緻店住&nbsp;</TD>
+        <TD class="A">台東市浙江路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">2380 萬&nbsp;</TD>
+        <TD class="A">94.29 坪&nbsp;</TD>
+		<TD class="A">81.67 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 4廳 / 4衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">31.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04683&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生醫院前建地&nbsp;</TD>
+        <TD class="A">台東市光明段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">980 萬&nbsp;</TD>
+        <TD class="A">35.09 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">27.92萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04680&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">四川路建地&nbsp;</TD>
+        <TD class="A">台東市豐川段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1221.2 萬&nbsp;</TD>
+        <TD class="A">179.59 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">6.79萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04678&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">貓山休閒小農地&nbsp;</TD>
+        <TD class="A">台東市南榮段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">777 萬&nbsp;</TD>
+        <TD class="A">275.58 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.81萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04674&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">溫泉路都內農地&nbsp;</TD>
+        <TD class="A">台東市溫泉路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">368 萬&nbsp;</TD>
+        <TD class="A">720.89 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.51萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04677&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站狠漂亮建地&nbsp;</TD>
+        <TD class="A">台東市岩灣段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">810 萬&nbsp;</TD>
+        <TD class="A">36.06 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">22.46萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04675&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐源狠便宜農地&nbsp;</TD>
+        <TD class="A">台東市大豐段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">500 萬&nbsp;</TD>
+        <TD class="A">1199.09 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.41萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04676&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">正氣北有後院邊間&nbsp;</TD>
+        <TD class="A">台東市正氣北路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">698 萬&nbsp;</TD>
+        <TD class="A">37.23 坪&nbsp;</TD>
+		<TD class="A">37.23 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 0廳 / 4衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">51.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04670&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市區全新2房華廈&nbsp;</TD>
+        <TD class="A">台東市復興路&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">900 萬&nbsp;</TD>
+        <TD class="A">30.04 坪&nbsp;</TD>
+		<TD class="A">17.33 坪&nbsp;</TD>
+		<TD class="A">29.95萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">3&nbsp;/&nbsp;5</TD>
+        <TD class="A">0.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">王維琴&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04673&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近馬亨亨都內農地&nbsp;</TD>
+        <TD class="A">台東市新生段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3265.7 萬&nbsp;</TD>
+        <TD class="A">1632.89 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04671&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近東大方正農地&nbsp;</TD>
+        <TD class="A">台東市射馬干段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">927 萬&nbsp;</TD>
+        <TD class="A">1512.85 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.61萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04672&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">工業區建地廠房&nbsp;</TD>
+        <TD class="A">台東市豐工段&nbsp;</TD>
+		<TD class="A">工業用地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">14039 萬&nbsp;</TD>
+        <TD class="A">1477.81 坪&nbsp;</TD>
+		<TD class="A">371.29 坪&nbsp;</TD>
+		<TD class="A">9.49萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">48.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04666&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近日光橋店住&nbsp;</TD>
+        <TD class="A">台東市連航路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1480 萬&nbsp;</TD>
+        <TD class="A">75.89 坪&nbsp;</TD>
+		<TD class="A">64.05 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 4衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">19.5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04668&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本都內資材室&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1724 萬&nbsp;</TD>
+        <TD class="A">1265.38 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.36萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04667&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本2分農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">338 萬&nbsp;</TD>
+        <TD class="A">661.56 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.51萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04656&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本海景農舍&nbsp;</TD>
+        <TD class="A">台東市建和四街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">農舍</TD>
+        <TD class="A">2980 萬&nbsp;</TD>
+        <TD class="A">114.64 坪&nbsp;</TD>
+		<TD class="A">114.64 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 3廳 / 7衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">29.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04657&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">恩典綠意庭院&nbsp;</TD>
+        <TD class="A">台東市中華路四段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">3600 萬&nbsp;</TD>
+        <TD class="A">46.75 坪&nbsp;</TD>
+		<TD class="A">46.75 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 4廳 / 2衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">59.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04660&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">學校旁店面&nbsp;</TD>
+        <TD class="A">台東市傳廣路&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1150 萬&nbsp;</TD>
+        <TD class="A">68.05 坪&nbsp;</TD>
+		<TD class="A">51.72 坪&nbsp;</TD>
+		<TD class="A">16.89萬/坪</TD>
+        <TD class="A">1房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;1&nbsp;/&nbsp;7</TD>
+        <TD class="A">32.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04654&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東基商圈三房華廈&nbsp;</TD>
+        <TD class="A">台東市傳廣路&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">650 萬&nbsp;</TD>
+        <TD class="A">28.65 坪&nbsp;</TD>
+		<TD class="A">18.57 坪&nbsp;</TD>
+		<TD class="A">22.68萬/坪</TD>
+        <TD class="A">3房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">5&nbsp;/&nbsp;8</TD>
+        <TD class="A">30 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04648&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本都內甲2農地&nbsp;</TD>
+        <TD class="A">台東市建康段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2350 萬&nbsp;</TD>
+        <TD class="A">3759.28 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.62萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04650&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">漢中大道別墅&nbsp;</TD>
+        <TD class="A">台東市漢中街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1880 萬&nbsp;</TD>
+        <TD class="A">73.81 坪&nbsp;</TD>
+		<TD class="A">67.96 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 6廳 / 4衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;3&nbsp;/&nbsp;3+2</TD>
+        <TD class="A">29.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04647&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東基收租店住&nbsp;</TD>
+        <TD class="A">台東市杭州街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">2080 萬&nbsp;</TD>
+        <TD class="A">75.08 坪&nbsp;</TD>
+		<TD class="A">75.08 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">13房 / 6廳 / 8衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">44.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04645&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">仁二公園前別墅&nbsp;</TD>
+        <TD class="A">台東市仁二街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1388 萬&nbsp;</TD>
+        <TD class="A">46.21 坪&nbsp;</TD>
+		<TD class="A">46.21 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">37.5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04642&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">馬偕金雞母&nbsp;</TD>
+        <TD class="A">台東市正氣北路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">998 萬&nbsp;</TD>
+        <TD class="A">24.56 坪&nbsp;</TD>
+		<TD class="A">24.56 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 1廳 / 5衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">47.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04634&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生金店面&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1280 萬&nbsp;</TD>
+        <TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">25.6萬/坪</TD>
+        <TD class="A">0房 / 0廳 / 2衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">5.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">裝修&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04632&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">品味2房大樓&nbsp;</TD>
+        <TD class="A">台東市光榮街&nbsp;</TD>
+		<TD class="A">大樓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">838 萬&nbsp;</TD>
+        <TD class="A">25.9 坪&nbsp;</TD>
+		<TD class="A">16.89 坪&nbsp;</TD>
+		<TD class="A">32.34萬/坪</TD>
+        <TD class="A">2房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">10&nbsp;/&nbsp;10</TD>
+        <TD class="A">5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04631&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">寶中旁面寬別墅&nbsp;</TD>
+        <TD class="A">台東市中興路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1550 萬&nbsp;</TD>
+        <TD class="A">54.27 坪&nbsp;</TD>
+		<TD class="A">48.31 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">37.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04633&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">好視野有廚房套房&nbsp;</TD>
+        <TD class="A">台東市中興路二段&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">328 萬&nbsp;</TD>
+        <TD class="A">13.34 坪&nbsp;</TD>
+		<TD class="A">8.96 坪&nbsp;</TD>
+		<TD class="A">24.57萬/坪</TD>
+        <TD class="A">1房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">9&nbsp;/&nbsp;9</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04626&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">河岸資材室農地&nbsp;</TD>
+        <TD class="A">台東市豐富段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1050 萬&nbsp;</TD>
+        <TD class="A">415.61 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.52萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04627&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中正路輕屋齡店住&nbsp;</TD>
+        <TD class="A">台東市中正路&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1880 萬&nbsp;</TD>
+        <TD class="A">57.27 坪&nbsp;</TD>
+		<TD class="A">53.51 坪&nbsp;</TD>
+		<TD class="A">32.82萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 2.5衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">10 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04628&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">仁五街漂亮別墅&nbsp;</TD>
+        <TD class="A">台東市仁五街&nbsp;</TD>
+		<TD class="A">土地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1480 萬&nbsp;</TD>
+        <TD class="A">34.48 坪&nbsp;</TD>
+		<TD class="A">49.47 坪&nbsp;</TD>
+		<TD class="A">42.91萬/坪</TD>
+        <TD class="A">3房 / 3廳 / 3衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">33.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04624&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">工業區大地坪店面&nbsp;</TD>
+        <TD class="A">台東市大正路&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">廠房</TD>
+        <TD class="A">8580 萬&nbsp;</TD>
+        <TD class="A">237.77 坪&nbsp;</TD>
+		<TD class="A">237.77 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">35.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04615&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐面寬大別墅&nbsp;</TD>
+        <TD class="A">台東市文山路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1598 萬&nbsp;</TD>
+        <TD class="A">48.34 坪&nbsp;</TD>
+		<TD class="A">44.17 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">35.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04605&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">日常靜墅&nbsp;</TD>
+        <TD class="A">台東市新展街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1028 萬&nbsp;</TD>
+        <TD class="A">53.6 坪&nbsp;</TD>
+		<TD class="A">40.36 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;4</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04595&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近水利公園農地&nbsp;</TD>
+        <TD class="A">台東市上岩灣段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">382 萬&nbsp;</TD>
+        <TD class="A">516.9 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.73萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04596&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大鎮E區漂亮頂樓&nbsp;</TD>
+        <TD class="A">台東市新展街&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">680 萬&nbsp;</TD>
+        <TD class="A">35.09 坪&nbsp;</TD>
+		<TD class="A">21.04 坪&nbsp;</TD>
+		<TD class="A">19.37萬/坪</TD>
+        <TD class="A">3房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">7&nbsp;/&nbsp;7</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04591&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市區前後路透天&nbsp;</TD>
+        <TD class="A">台東市徐州街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">768 萬&nbsp;</TD>
+        <TD class="A">27.57 坪&nbsp;</TD>
+		<TD class="A">27.57 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">50.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04590&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">開發隊兩分農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">396 萬&nbsp;</TD>
+        <TD class="A">605 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.65萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04587&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政區商圈平房A&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">398 萬&nbsp;</TD>
+        <TD class="A">12.08 坪&nbsp;</TD>
+		<TD class="A">12.08 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">49.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04581&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">仁字區庭園華廈&nbsp;</TD>
+        <TD class="A">台東市傳廣路&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">478 萬&nbsp;</TD>
+        <TD class="A">21.88 坪&nbsp;</TD>
+		<TD class="A">14.7 坪&nbsp;</TD>
+		<TD class="A">21.83萬/坪</TD>
+        <TD class="A">2房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">6&nbsp;/&nbsp;7</TD>
+        <TD class="A">32.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04579&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東海2房華廈&nbsp;</TD>
+        <TD class="A">台東市文心街&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">580 萬&nbsp;</TD>
+        <TD class="A">30.29 坪&nbsp;</TD>
+		<TD class="A">19.68 坪&nbsp;</TD>
+		<TD class="A">19.14萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">8&nbsp;/&nbsp;8</TD>
+        <TD class="A">31.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04573&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">歐式庭園獨棟農舍&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">農舍</TD>
+        <TD class="A">3600 萬&nbsp;</TD>
+        <TD class="A">169.56 坪&nbsp;</TD>
+		<TD class="A">158.87 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">12房 / 4廳 / 9衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">25.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04575&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">勝利街3樓公寓&nbsp;</TD>
+        <TD class="A">台東市勝利街&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">398 萬&nbsp;</TD>
+        <TD class="A">34.33 坪&nbsp;</TD>
+		<TD class="A">23.83 坪&nbsp;</TD>
+		<TD class="A">11.59萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">3&nbsp;/&nbsp;4</TD>
+        <TD class="A">43.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04577&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中興路建地&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1145 萬&nbsp;</TD>
+        <TD class="A">71.56 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">16萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04578&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">文教區三房華廈&nbsp;</TD>
+        <TD class="A">台東市仁七街&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">588 萬&nbsp;</TD>
+        <TD class="A">30.85 坪&nbsp;</TD>
+		<TD class="A">21.25 坪&nbsp;</TD>
+		<TD class="A">19.05萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">7&nbsp;/&nbsp;7</TD>
+        <TD class="A">32.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04571&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大樓價全新小墅&nbsp;</TD>
+        <TD class="A">台東市志航二街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">938 萬&nbsp;</TD>
+        <TD class="A">15.99 坪&nbsp;</TD>
+		<TD class="A">15.99 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">1.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04572&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新生三角窗店住&nbsp;</TD>
+        <TD class="A">台東市新生路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1188 萬&nbsp;</TD>
+        <TD class="A">28.86 坪&nbsp;</TD>
+		<TD class="A">25.9 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 1廳 / 3.5衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">39.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04570&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">山西路建地&nbsp;</TD>
+        <TD class="A">台東市豐航段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1731 萬&nbsp;</TD>
+        <TD class="A">279.33 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">6.19萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04568&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">開發隊雙面路農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">900 萬&nbsp;</TD>
+        <TD class="A">1481.64 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.6萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04567&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政區商圈平房B&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">458 萬&nbsp;</TD>
+        <TD class="A">10.82 坪&nbsp;</TD>
+		<TD class="A">10.82 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">49.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04565&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">洛陽街樂活透天&nbsp;</TD>
+        <TD class="A">台東市洛陽街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1398 萬&nbsp;</TD>
+        <TD class="A">42.15 坪&nbsp;</TD>
+		<TD class="A">42.15 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">43.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04564&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐田優質小平房&nbsp;</TD>
+        <TD class="A">台東市中興路四段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">298 萬&nbsp;</TD>
+        <TD class="A">11.75 坪&nbsp;</TD>
+		<TD class="A">11.75 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">1房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">48.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04558&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中央市場商區店住&nbsp;</TD>
+        <TD class="A">台東市信義路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1780 萬&nbsp;</TD>
+        <TD class="A">61.29 坪&nbsp;</TD>
+		<TD class="A">60.35 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 3廳 / 2.5衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">40.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04556&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路三角窗建地&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3715 萬&nbsp;</TD>
+        <TD class="A">94.07 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">39.48萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04551&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站豪門尊邸&nbsp;</TD>
+        <TD class="A">台東市新站一街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">5200 萬&nbsp;</TD>
+        <TD class="A">207.12 坪&nbsp;</TD>
+		<TD class="A">194.15 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">15房 / 4廳 / 14衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">13.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04548&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐家和溫馨別墅&nbsp;</TD>
+        <TD class="A">台東市豐榮路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1380 萬&nbsp;</TD>
+        <TD class="A">55.57 坪&nbsp;</TD>
+		<TD class="A">55.57 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">34.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04547&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">長沙超值公寓&nbsp;</TD>
+        <TD class="A">台東市長沙街&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">468 萬&nbsp;</TD>
+        <TD class="A">32.62 坪&nbsp;</TD>
+		<TD class="A">24.86 坪&nbsp;</TD>
+		<TD class="A">14.34萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;4</TD>
+        <TD class="A">30.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04541&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">車站天光邊間別墅&nbsp;</TD>
+        <TD class="A">台東市新站路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2088 萬&nbsp;</TD>
+        <TD class="A">75.68 坪&nbsp;</TD>
+		<TD class="A">68.6 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">1.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04539&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近更生路都內農地&nbsp;</TD>
+        <TD class="A">台東市濟南街&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2272 萬&nbsp;</TD>
+        <TD class="A">1481.94 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.53萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04537&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐川段農地&nbsp;</TD>
+        <TD class="A">台東市四川路二段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1751 萬&nbsp;</TD>
+        <TD class="A">2581.59 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.67萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04535&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">鐵花村步道旁邊間&nbsp;</TD>
+        <TD class="A">台東市博愛路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">2680 萬&nbsp;</TD>
+        <TD class="A">91.72 坪&nbsp;</TD>
+		<TD class="A">91.72 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">7房 / 3廳 / 4衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">34.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04533&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">河堤雙景大別墅&nbsp;</TD>
+        <TD class="A">台東市仁昌街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1398 萬&nbsp;</TD>
+        <TD class="A">40.06 坪&nbsp;</TD>
+		<TD class="A">35.6 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">39.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04529&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">樸境臻品電梯大宅&nbsp;</TD>
+        <TD class="A">台東市志航路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2980 萬&nbsp;</TD>
+        <TD class="A">97.69 坪&nbsp;</TD>
+		<TD class="A">91.14 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">0.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04525&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中興路上店住&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">698 萬&nbsp;</TD>
+        <TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">65.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04523&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東美光韻平車大樓&nbsp;</TD>
+        <TD class="A">台東市杭州街&nbsp;</TD>
+		<TD class="A">大樓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1238 萬&nbsp;</TD>
+        <TD class="A">50.41 坪&nbsp;</TD>
+		<TD class="A">27 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;15</TD>
+        <TD class="A">3.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有/1個/平面&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04517&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">鐵花稀有建地&nbsp;</TD>
+        <TD class="A">台東市光復路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1090 萬&nbsp;</TD>
+        <TD class="A">31.15 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">34.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04513&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近學區都計農地&nbsp;</TD>
+        <TD class="A">台東市順天段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1183 萬&nbsp;</TD>
+        <TD class="A">771.47 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.53萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04510&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">銀行商圈平車華廈&nbsp;</TD>
+        <TD class="A">台東市廣州街&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">998 萬&nbsp;</TD>
+        <TD class="A">35.37 坪&nbsp;</TD>
+		<TD class="A">17.26 坪&nbsp;</TD>
+		<TD class="A">28.2萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;5</TD>
+        <TD class="A">3.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04509&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">吉林低總價透天&nbsp;</TD>
+        <TD class="A">台東市吉林路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">445 萬&nbsp;</TD>
+        <TD class="A">37.6 坪&nbsp;</TD>
+		<TD class="A">34.86 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">31.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04503&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生雙臨路建地&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">土地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3200 萬&nbsp;</TD>
+        <TD class="A">106.78 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">29.96萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04499&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站興安路建地&nbsp;</TD>
+        <TD class="A">台東市興安段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3590 萬&nbsp;</TD>
+        <TD class="A">163.35 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">21.97萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04497&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐段三角窗農地&nbsp;</TD>
+        <TD class="A">台東市大豐段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1142 萬&nbsp;</TD>
+        <TD class="A">2794.02 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.4萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04496&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">志航路山景店住&nbsp;</TD>
+        <TD class="A">台東市志航路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2380 萬&nbsp;</TD>
+        <TD class="A">65.91 坪&nbsp;</TD>
+		<TD class="A">62.4 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">1.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04468&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐一路發別墅&nbsp;</TD>
+        <TD class="A">台東市中華路二段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住商</TD>
+        <TD class="A">750 萬&nbsp;</TD>
+        <TD class="A">36.75 坪&nbsp;</TD>
+		<TD class="A">31.54 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">31.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04463&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近浙江路漂亮建地&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1820 萬&nbsp;</TD>
+        <TD class="A">65.03 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">27.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04460&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本漁光靜田農地&nbsp;</TD>
+        <TD class="A">台東市建康段&nbsp;</TD>
+		<TD class="A">土地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">950 萬&nbsp;</TD>
+        <TD class="A">1549.05 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.61萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄒逸凡&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04455&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">台東大學2房平房&nbsp;</TD>
+        <TD class="A">台東市大學路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">550 萬&nbsp;</TD>
+        <TD class="A">21.91 坪&nbsp;</TD>
+		<TD class="A">21.91 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">20 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04449&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐透天邊間&nbsp;</TD>
+        <TD class="A">台東市豐榮路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">750 萬&nbsp;</TD>
+        <TD class="A">33.97 坪&nbsp;</TD>
+		<TD class="A">31.61 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 3廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">41.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04448&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近馬蘭橋店面&nbsp;</TD>
+        <TD class="A">台東市中興路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">968 萬&nbsp;</TD>
+        <TD class="A">58.22 坪&nbsp;</TD>
+		<TD class="A">58.22 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">0房 / 2廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">49.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04444&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">寬邊間設計感別墅&nbsp;</TD>
+        <TD class="A">台東市志航路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1860 萬&nbsp;</TD>
+        <TD class="A">72.62 坪&nbsp;</TD>
+		<TD class="A">69.99 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">11.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04441&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本優質透天&nbsp;</TD>
+        <TD class="A">台東市知本路二段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">658 萬&nbsp;</TD>
+        <TD class="A">48.73 坪&nbsp;</TD>
+		<TD class="A">43.49 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">21.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04436&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生路整新邊間店住&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1360 萬&nbsp;</TD>
+        <TD class="A">31.07 坪&nbsp;</TD>
+		<TD class="A">31.07 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 4衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">49.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04437&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近省道顯眼農地&nbsp;</TD>
+        <TD class="A">台東市大豐段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1050 萬&nbsp;</TD>
+        <TD class="A">1070.9 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04423&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">長安街收租置產宅&nbsp;</TD>
+        <TD class="A">台東市長安街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1180 萬&nbsp;</TD>
+        <TD class="A">27.4 坪&nbsp;</TD>
+		<TD class="A">27.4 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">7房 / 0廳 / 7衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">49.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04424&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">卑南臨路百坪建地&nbsp;</TD>
+        <TD class="A">台東市更生北路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">17960 萬&nbsp;</TD>
+        <TD class="A">816.43 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">21.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04416&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐源甲建2&nbsp;</TD>
+        <TD class="A">台東市豐川段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1062.8 萬&nbsp;</TD>
+        <TD class="A">106.28 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">9.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04415&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近知本資材室農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">780 萬&nbsp;</TD>
+        <TD class="A">905.08 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.86萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04417&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">仁八街有車庫透天&nbsp;</TD>
+        <TD class="A">台東市仁八街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">880 萬&nbsp;</TD>
+        <TD class="A">37.14 坪&nbsp;</TD>
+		<TD class="A">37.14 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">41.4 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04395&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">樂利路方正建地&nbsp;</TD>
+        <TD class="A">台東市樂利路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">650 萬&nbsp;</TD>
+        <TD class="A">37.44 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">17.35萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04393&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">外環特農&nbsp;</TD>
+        <TD class="A">台東市梧州段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">738 萬&nbsp;</TD>
+        <TD class="A">1096.87 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.67萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04387&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站綠意電梯別墅&nbsp;</TD>
+        <TD class="A">台東市志航路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2380 萬&nbsp;</TD>
+        <TD class="A">78.79 坪&nbsp;</TD>
+		<TD class="A">71.77 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 3廳 / 5衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">1.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04384&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐田都計果園&nbsp;</TD>
+        <TD class="A">台東市豐利段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1649 萬&nbsp;</TD>
+        <TD class="A">2105.2 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04380&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近馬偕三房公寓&nbsp;</TD>
+        <TD class="A">台東市長沙街&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">620 萬&nbsp;</TD>
+        <TD class="A">39.49 坪&nbsp;</TD>
+		<TD class="A">30.82 坪&nbsp;</TD>
+		<TD class="A">15.69萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;4</TD>
+        <TD class="A">32.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">王維琴&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04372&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新園小平房建地&nbsp;</TD>
+        <TD class="A">台東市新園路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">650 萬&nbsp;</TD>
+        <TD class="A">114.64 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">5.66萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04370&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">四維更生口金店住&nbsp;</TD>
+        <TD class="A">台東市四維路三段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1588 萬&nbsp;</TD>
+        <TD class="A">31.78 坪&nbsp;</TD>
+		<TD class="A">29.43 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">29.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04361&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本小農地&nbsp;</TD>
+        <TD class="A">台東市雲南路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">130 萬&nbsp;</TD>
+        <TD class="A">166.38 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04355&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">崎仔頭建地&nbsp;</TD>
+        <TD class="A">台東市青海路四段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">378 萬&nbsp;</TD>
+        <TD class="A">53.97 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">7萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04348&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐源甲建1&nbsp;</TD>
+        <TD class="A">台東市豐川段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1067 萬&nbsp;</TD>
+        <TD class="A">106.71 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">9.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04339&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">建東農地&nbsp;</TD>
+        <TD class="A">台東市射馬干段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1558 萬&nbsp;</TD>
+        <TD class="A">2179.65 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.71萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04337&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本收租小平房&nbsp;</TD>
+        <TD class="A">台東市大和路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">288 萬&nbsp;</TD>
+        <TD class="A">9.01 坪&nbsp;</TD>
+		<TD class="A">9.01 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">1房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">53.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04330&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">吉泰路建地A&nbsp;</TD>
+        <TD class="A">台東市吉泰路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1148 萬&nbsp;</TD>
+        <TD class="A">158.47 坪&nbsp;</TD>
+		<TD class="A">31.69 坪&nbsp;</TD>
+		<TD class="A">7.24萬/坪</TD>
+        <TD class="A">開放&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">45.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04332&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">吉泰路建地B&nbsp;</TD>
+        <TD class="A">台東市吉泰路&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">585 萬&nbsp;</TD>
+        <TD class="A">65.65 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">8.91萬/坪</TD>
+        <TD class="A">開放&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">45.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04334&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">臨海路建地1&nbsp;</TD>
+        <TD class="A">台東市湧泉段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1350 萬&nbsp;</TD>
+        <TD class="A">79.55 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">16.97萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">俞承宏&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04326&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中正路商業區店住&nbsp;</TD>
+        <TD class="A">台東市中正路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1180 萬&nbsp;</TD>
+        <TD class="A">56.44 坪&nbsp;</TD>
+		<TD class="A">56.44 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 2廳 / 2.5衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">60.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04327&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大鎮平車套房&nbsp;</TD>
+        <TD class="A">台東市中興路二段&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">368 萬&nbsp;</TD>
+        <TD class="A">11.86 坪&nbsp;</TD>
+		<TD class="A">7.67 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">1房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">6&nbsp;/&nbsp;9</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04313&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中正路商業店面&nbsp;</TD>
+        <TD class="A">台東市中正路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">3800 萬&nbsp;</TD>
+        <TD class="A">116.47 坪&nbsp;</TD>
+		<TD class="A">116.47 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 8廳 / 5衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">37.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04308&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本旁復古平房&nbsp;</TD>
+        <TD class="A">台東市雲南路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">495 萬&nbsp;</TD>
+        <TD class="A">7.46 坪&nbsp;</TD>
+		<TD class="A">7.46 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">0房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">52.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04304&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近知本都內農地A&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">399.7 萬&nbsp;</TD>
+        <TD class="A">333.14 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.19萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04305&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近知本都內農地B&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">334.5 萬&nbsp;</TD>
+        <TD class="A">278.79 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.19萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04306&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">溫馨別墅&nbsp;</TD>
+        <TD class="A">台東市民航路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1088 萬&nbsp;</TD>
+        <TD class="A">52.11 坪&nbsp;</TD>
+		<TD class="A">44.74 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">22.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04287&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路大地坪別墅&nbsp;</TD>
+        <TD class="A">台東市中華路二段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2000 萬&nbsp;</TD>
+        <TD class="A">51.9 坪&nbsp;</TD>
+		<TD class="A">51.9 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">34.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04269&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站轉角建地&nbsp;</TD>
+        <TD class="A">台東市岩灣段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2472 萬&nbsp;</TD>
+        <TD class="A">123.58 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">20萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04270&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本車站農地&nbsp;</TD>
+        <TD class="A">台東市富榮路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3159 萬&nbsp;</TD>
+        <TD class="A">2060.87 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.53萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04263&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大豐區農地&nbsp;</TD>
+        <TD class="A">台東市豐樂路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1800 萬&nbsp;</TD>
+        <TD class="A">1474.84 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.22萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04261&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路潛力建地&nbsp;</TD>
+        <TD class="A">台東市中華路二段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1041 萬&nbsp;</TD>
+        <TD class="A">40.36 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">25.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04262&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本都內小農地1&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">358 萬&nbsp;</TD>
+        <TD class="A">342.68 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.04萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04240&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本都內小農地2&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">358 萬&nbsp;</TD>
+        <TD class="A">342.68 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.04萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04241&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">永安御所&nbsp;</TD>
+        <TD class="A">台東市永安街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1860 萬&nbsp;</TD>
+        <TD class="A">52.08 坪&nbsp;</TD>
+		<TD class="A">47.89 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">預售屋</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04238&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">稀有農建地送平房&nbsp;</TD>
+        <TD class="A">台東市豐里街&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1500 萬&nbsp;</TD>
+        <TD class="A">269.06 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">5.57萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04220&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">飯店旁農地&nbsp;</TD>
+        <TD class="A">台東市大豐段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">967 萬&nbsp;</TD>
+        <TD class="A">2022.69 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.47萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04217&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大鎮三房晴朗居&nbsp;</TD>
+        <TD class="A">台東市新展街&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">698 萬&nbsp;</TD>
+        <TD class="A">37.93 坪&nbsp;</TD>
+		<TD class="A">22.65 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;7</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有/1個&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04219&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本學區旁建地&nbsp;</TD>
+        <TD class="A">台東市青林段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">868 萬&nbsp;</TD>
+        <TD class="A">191.95 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">4.52萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04211&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路面寬店面&nbsp;</TD>
+        <TD class="A">台東市中華路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">3980 萬&nbsp;</TD>
+        <TD class="A">59.9 坪&nbsp;</TD>
+		<TD class="A">59.9 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 1廳 / 3衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">55 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04201&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">史博館大地坪透天&nbsp;</TD>
+        <TD class="A">台東市博物館路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1180 萬&nbsp;</TD>
+        <TD class="A">31.25 坪&nbsp;</TD>
+		<TD class="A">25.74 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">41.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">王維琴&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04194&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站晴朗靜透天&nbsp;</TD>
+        <TD class="A">台東市興盛路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1380 萬&nbsp;</TD>
+        <TD class="A">92.58 坪&nbsp;</TD>
+		<TD class="A">81.62 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 4衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">29.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04185&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">建華5分農地&nbsp;</TD>
+        <TD class="A">台東市建華段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">885 萬&nbsp;</TD>
+        <TD class="A">1732.42 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.51萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04171&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">學區旁都內農地&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">750 萬&nbsp;</TD>
+        <TD class="A">522.11 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.43萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04152&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">都計小農夫農地&nbsp;</TD>
+        <TD class="A">台東市豐航段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">450 萬&nbsp;</TD>
+        <TD class="A">438.79 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.02萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04143&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">馬亨亨稻香大道&nbsp;</TD>
+        <TD class="A">台東市新生段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">9765 萬&nbsp;</TD>
+        <TD class="A">2653.44 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">3.68萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04126&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">馬亨亨前後路農地&nbsp;</TD>
+        <TD class="A">台東市南榮段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1800 萬&nbsp;</TD>
+        <TD class="A">604.5 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.97萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04125&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">仁和街別墅&nbsp;</TD>
+        <TD class="A">台東市仁和街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1060 萬&nbsp;</TD>
+        <TD class="A">61.68 坪&nbsp;</TD>
+		<TD class="A">57.19 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 3廳 / 5衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">33 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04092&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近中華路建地&nbsp;</TD>
+        <TD class="A">台東市梧州段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2150 萬&nbsp;</TD>
+        <TD class="A">126.6 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">16.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04102&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">真賺錢商業區建地&nbsp;</TD>
+        <TD class="A">台東市台東段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1252 萬&nbsp;</TD>
+        <TD class="A">32.97 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">37.97萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">曾韻靜&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04104&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">好樂迪收租店面&nbsp;</TD>
+        <TD class="A">台東市中華路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">3180 萬&nbsp;</TD>
+        <TD class="A">92.21 坪&nbsp;</TD>
+		<TD class="A">87.5 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 0廳 / 7衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">39.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04084&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">卑南希望別墅&nbsp;</TD>
+        <TD class="A">台東市南一街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">3250 萬&nbsp;</TD>
+        <TD class="A">102.84 坪&nbsp;</TD>
+		<TD class="A">90.5 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 3廳 / 4衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;2</TD>
+        <TD class="A">31.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04062&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">日安南京路&nbsp;</TD>
+        <TD class="A">台東市南京路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">12000 萬&nbsp;</TD>
+        <TD class="A">155.15 坪&nbsp;</TD>
+		<TD class="A">150.81 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">26房 / 1廳 / 18衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">27.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04058&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">卑南迷你花園建地&nbsp;</TD>
+        <TD class="A">台東市中清段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">200 萬&nbsp;</TD>
+        <TD class="A">20.18 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">9.9萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04054&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站文昌路建地&nbsp;</TD>
+        <TD class="A">台東市岩灣段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">857 萬&nbsp;</TD>
+        <TD class="A">40.82 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">20.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04032&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政區都計農地3&nbsp;</TD>
+        <TD class="A">台東市豐年段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2217 萬&nbsp;</TD>
+        <TD class="A">852.71 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.59萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04028&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政區都計農地2&nbsp;</TD>
+        <TD class="A">台東市豐年段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2099.5 萬&nbsp;</TD>
+        <TD class="A">807.47 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.6萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04027&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政綠意農舍&nbsp;</TD>
+        <TD class="A">台東市南島大道&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">農舍</TD>
+        <TD class="A">3980 萬&nbsp;</TD>
+        <TD class="A">51.27 坪&nbsp;</TD>
+		<TD class="A">51.27 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">11.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04025&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">行政區都計農地1&nbsp;</TD>
+        <TD class="A">台東市豐年段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1999 萬&nbsp;</TD>
+        <TD class="A">768.93 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.59萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04026&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐里農地&nbsp;</TD>
+        <TD class="A">台東市豐里段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">860 萬&nbsp;</TD>
+        <TD class="A">290.78 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.95萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB04022&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">車站電梯豪氣別墅&nbsp;</TD>
+        <TD class="A">台東市樂利路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2280 萬&nbsp;</TD>
+        <TD class="A">76.55 坪&nbsp;</TD>
+		<TD class="A">70.6 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 1廳 / 5.5衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">1.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03996&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">車站三角窗別墅&nbsp;</TD>
+        <TD class="A">台東市國泰路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1680 萬&nbsp;</TD>
+        <TD class="A">49.6 坪&nbsp;</TD>
+		<TD class="A">46.27 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">5.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03995&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">漢中邊間&nbsp;</TD>
+        <TD class="A">台東市漢中街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1950 萬&nbsp;</TD>
+        <TD class="A">62.83 坪&nbsp;</TD>
+		<TD class="A">50.62 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 2.5衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">30 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03989&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">石山水電齊全農地&nbsp;</TD>
+        <TD class="A">台東市石山段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1677 萬&nbsp;</TD>
+        <TD class="A">3118.47 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.53萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03986&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近成都南路農地&nbsp;</TD>
+        <TD class="A">台東市豐成段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1851 萬&nbsp;</TD>
+        <TD class="A">1768.03 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.04萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03978&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">碧海藍天農地&nbsp;</TD>
+        <TD class="A">台東市合江段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">463 萬&nbsp;</TD>
+        <TD class="A">1001.93 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.46萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03973&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐里近省道農地&nbsp;</TD>
+        <TD class="A">台東市豐源段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2450.8 萬&nbsp;</TD>
+        <TD class="A">3127.84 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03970&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大車庫透天&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">798 萬&nbsp;</TD>
+        <TD class="A">31.8 坪&nbsp;</TD>
+		<TD class="A">30.74 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">40.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03965&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">開發隊2分農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">393 萬&nbsp;</TD>
+        <TD class="A">687.88 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.57萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03950&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近正氣北都計農地&nbsp;</TD>
+        <TD class="A">台東市綏遠路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3107 萬&nbsp;</TD>
+        <TD class="A">1412.37 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.19萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03941&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐榮國小的透天&nbsp;</TD>
+        <TD class="A">台東市中華路二段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">685 萬&nbsp;</TD>
+        <TD class="A">16.17 坪&nbsp;</TD>
+		<TD class="A">16.17 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 3廳 / 1衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;</TD>
+        <TD class="A">51.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03940&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本有建物農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1080 萬&nbsp;</TD>
+        <TD class="A">625.26 坪&nbsp;</TD>
+		<TD class="A">20.76 坪&nbsp;</TD>
+		<TD class="A">1.72萬/坪</TD>
+        <TD class="A">房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">10.5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03931&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本收租荖葉農地&nbsp;</TD>
+        <TD class="A">台東市知本段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">298 萬&nbsp;</TD>
+        <TD class="A">302.5 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03916&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市場旁三角窗店住&nbsp;</TD>
+        <TD class="A">台東市正氣路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">4600 萬&nbsp;</TD>
+        <TD class="A">87 坪&nbsp;</TD>
+		<TD class="A">87 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">54.4 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03914&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">桂田旁三角窗店住&nbsp;</TD>
+        <TD class="A">台東市正氣路&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">4600 萬&nbsp;</TD>
+        <TD class="A">95.95 坪&nbsp;</TD>
+		<TD class="A">81.88 坪&nbsp;</TD>
+		<TD class="A">47.93萬/坪</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;5&nbsp;/&nbsp;5</TD>
+        <TD class="A">30.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03915&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路大地坪店住&nbsp;</TD>
+        <TD class="A">台東市中華路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">2580 萬&nbsp;</TD>
+        <TD class="A">30.04 坪&nbsp;</TD>
+		<TD class="A">30.04 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">0房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">53.4 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03867&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">貓山有水電美農地&nbsp;</TD>
+        <TD class="A">台東市南榮段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1580 萬&nbsp;</TD>
+        <TD class="A">978.28 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.61萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03868&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">卑南社區大建地&nbsp;</TD>
+        <TD class="A">台東市南清段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">13000 萬&nbsp;</TD>
+        <TD class="A">971.17 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">13.38萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03862&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">醫院旁1樓店面&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1250 萬&nbsp;</TD>
+        <TD class="A">32.96 坪&nbsp;</TD>
+		<TD class="A">30.1 坪&nbsp;</TD>
+		<TD class="A">37.92萬/坪</TD>
+        <TD class="A">1房 / 1廳 / 1衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">B1&nbsp;-&nbsp;1&nbsp;/&nbsp;4</TD>
+        <TD class="A">43.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03846&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">公園有建物農地&nbsp;</TD>
+        <TD class="A">台東市文化公園路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">3800 萬&nbsp;</TD>
+        <TD class="A">857.5 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">4.43萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03841&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">迪化街透天&nbsp;</TD>
+        <TD class="A">台東市迪化街&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">480 萬&nbsp;</TD>
+        <TD class="A">23.26 坪&nbsp;</TD>
+		<TD class="A">23.26 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">45.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">黃&#28249;詅&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03831&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生路好店住&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1288 萬&nbsp;</TD>
+        <TD class="A">33.94 坪&nbsp;</TD>
+		<TD class="A">33.94 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 1廳 / 2衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;</TD>
+        <TD class="A">47.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03817&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近馬亨亨農地&nbsp;</TD>
+        <TD class="A">台東市南榮段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1937 萬&nbsp;</TD>
+        <TD class="A">774.91 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.49萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03785&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">馬亨亨漂亮農地&nbsp;</TD>
+        <TD class="A">台東市南榮段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1666 萬&nbsp;</TD>
+        <TD class="A">559.08 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.97萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03770&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">豐年百坪建地&nbsp;</TD>
+        <TD class="A">台東市中興路二段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1680 萬&nbsp;</TD>
+        <TD class="A">151.91 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">11.05萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">高靜華&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03751&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">車站旁獨棟建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">690 萬&nbsp;</TD>
+        <TD class="A">36.69 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">18.8萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03731&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路醒目三角窗&nbsp;</TD>
+        <TD class="A">台東市中華路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">3588 萬&nbsp;</TD>
+        <TD class="A">78.34 坪&nbsp;</TD>
+		<TD class="A">45.81 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">0房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1</TD>
+        <TD class="A">1.7 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03715&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">一方晴&nbsp;</TD>
+        <TD class="A">台東市樂利路&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1368 萬&nbsp;</TD>
+        <TD class="A">40.79 坪&nbsp;</TD>
+		<TD class="A">40.79 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">預售屋</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03658&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">河堤寧靜社區透天&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">798 萬&nbsp;</TD>
+        <TD class="A">33.03 坪&nbsp;</TD>
+		<TD class="A">33.03 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 1.5衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">44.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">王維琴&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03617&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">面寬優質獨棟別墅&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1780 萬&nbsp;</TD>
+        <TD class="A">79.12 坪&nbsp;</TD>
+		<TD class="A">75.31 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;</TD>
+        <TD class="A">9.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03609&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中華路買地送屋&nbsp;</TD>
+        <TD class="A">台東市中華路二段&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1373.2 萬&nbsp;</TD>
+        <TD class="A">34.33 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">39.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03610&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">省道都計農地A&nbsp;</TD>
+        <TD class="A">台東市知本路二段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2207 萬&nbsp;</TD>
+        <TD class="A">1206.67 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.82萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03605&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">車站獨棟美別墅&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1980 萬&nbsp;</TD>
+        <TD class="A">87 坪&nbsp;</TD>
+		<TD class="A">78.51 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">7房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">12.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03599&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大面寬漂亮店住&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1680 萬&nbsp;</TD>
+        <TD class="A">67.44 坪&nbsp;</TD>
+		<TD class="A">60.1 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">29.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03581&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">志航新天地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1198 萬&nbsp;</TD>
+        <TD class="A">55.72 坪&nbsp;</TD>
+		<TD class="A">51.14 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 4衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;</TD>
+        <TD class="A">1.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03571&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近美術館建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2435 萬&nbsp;</TD>
+        <TD class="A">73.81 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">32.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03520&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">11年漂亮民宿&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1888 萬&nbsp;</TD>
+        <TD class="A">96.21 坪&nbsp;</TD>
+		<TD class="A">93.17 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">9房 / 1廳 / 10衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">11.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03480&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">無增建雙併民宿&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">4650 萬&nbsp;</TD>
+        <TD class="A">210.27 坪&nbsp;</TD>
+		<TD class="A">207.33 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">16房 / 2廳 / 17衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;4</TD>
+        <TD class="A">11.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03481&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">輕屋齡邊間別墅&nbsp;</TD>
+        <TD class="A">台東市中興路三段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1530 萬&nbsp;</TD>
+        <TD class="A">74.08 坪&nbsp;</TD>
+		<TD class="A">66.98 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">3&nbsp;/&nbsp;3</TD>
+        <TD class="A">10.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03434&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">傳廣路三角窗店住&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1980 萬&nbsp;</TD>
+        <TD class="A">39.37 坪&nbsp;</TD>
+		<TD class="A">39.37 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">51.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03440&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">南王左岸都內農地&nbsp;</TD>
+        <TD class="A">台東市新生北路&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">850 萬&nbsp;</TD>
+        <TD class="A">878.6 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.96萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03429&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近新生國中透天&nbsp;</TD>
+        <TD class="A">台東市中興路一段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">550 萬&nbsp;</TD>
+        <TD class="A">24.9 坪&nbsp;</TD>
+		<TD class="A">24.9 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">2&nbsp;/&nbsp;2+1</TD>
+        <TD class="A">50.4 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03431&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東糖社區面寬透天&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">998 萬&nbsp;</TD>
+        <TD class="A">29.7 坪&nbsp;</TD>
+		<TD class="A">29.7 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">45.9 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03421&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">轉角麒麟地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">318 萬&nbsp;</TD>
+        <TD class="A">26.51 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">11.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">王維琴&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03358&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">10米路旁農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">666 萬&nbsp;</TD>
+        <TD class="A">850.61 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.78萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03297&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近豐源大橋農地&nbsp;</TD>
+        <TD class="A">台東市中華路四段&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">566 萬&nbsp;</TD>
+        <TD class="A">850.62 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.66萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03298&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近全聯高投報店面&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">3280 萬&nbsp;</TD>
+        <TD class="A">67.36 坪&nbsp;</TD>
+		<TD class="A">64.34 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">7房 / 1廳 / 8衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">3&nbsp;/&nbsp;3+1</TD>
+        <TD class="A">33.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03216&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">貴陽1+1平房&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">438 萬&nbsp;</TD>
+        <TD class="A">21.68 坪&nbsp;</TD>
+		<TD class="A">21.68 坪&nbsp;</TD>
+		<TD class="A">20.19萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1+1</TD>
+        <TD class="A">53.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03143&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本大地坪透天&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">925 萬&nbsp;</TD>
+        <TD class="A">56.92 坪&nbsp;</TD>
+		<TD class="A">54.77 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 3衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;4&nbsp;/&nbsp;</TD>
+        <TD class="A">30.1 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03104&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">富岡臨省道建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1645 萬&nbsp;</TD>
+        <TD class="A">102.87 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">15.98萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03103&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近知本省道農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">687 萬&nbsp;</TD>
+        <TD class="A">813.61 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.84萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03085&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市區辦公華廈1&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住商</TD>
+        <TD class="A">2150 萬&nbsp;</TD>
+        <TD class="A">94.07 坪&nbsp;</TD>
+		<TD class="A">59.94 坪&nbsp;</TD>
+		<TD class="A">22.85萬/坪</TD>
+        <TD class="A">0房 / 0廳 / 3.5衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;</TD>
+        <TD class="A">31.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">侯君蓉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB03074&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">南王車位三房華廈A&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">858 萬&nbsp;</TD>
+        <TD class="A">34.19 坪&nbsp;</TD>
+		<TD class="A">18.89 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;5</TD>
+        <TD class="A">1.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">私有，私有/1個&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02933&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">南王車位三房華廈B&nbsp;</TD>
+        <TD class="A">台東市更生北路&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">878 萬&nbsp;</TD>
+        <TD class="A">35.25 坪&nbsp;</TD>
+		<TD class="A">23.94 坪&nbsp;</TD>
+		<TD class="A">24.9萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">4&nbsp;/&nbsp;5</TD>
+        <TD class="A">1.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無/1個&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02932&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">綏遠路都內農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">2112 萬&nbsp;</TD>
+        <TD class="A">1388.72 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.52萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">鄭湘璉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02899&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">富岡省道海景建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">899 萬&nbsp;</TD>
+        <TD class="A">83.64 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">10.74萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">蔡豐隆&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02787&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">展現自我裸透天&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1580 萬&nbsp;</TD>
+        <TD class="A">72.01 坪&nbsp;</TD>
+		<TD class="A">63.19 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 5衛&nbsp;</TD>
+        <TD class="A">北    &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;5&nbsp;/&nbsp;5</TD>
+        <TD class="A">2.5 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">毛胚&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02785&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">四維稀有電梯豪宅&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">4680 萬&nbsp;</TD>
+        <TD class="A">145.49 坪&nbsp;</TD>
+		<TD class="A">136.79 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">5房 / 2廳 / 6衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;5&nbsp;/&nbsp;5</TD>
+        <TD class="A">2.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02749&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">好視野有廚房套房&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">公寓</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">328 萬&nbsp;</TD>
+        <TD class="A">13.34 坪&nbsp;</TD>
+		<TD class="A">8.96 坪&nbsp;</TD>
+		<TD class="A">24.57萬/坪</TD>
+        <TD class="A">1房 / 0廳 / 1衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">9&nbsp;/&nbsp;9</TD>
+        <TD class="A">29.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02739&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">東基全聯在樓下&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">華廈</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">880 萬&nbsp;</TD>
+        <TD class="A">53.35 坪&nbsp;</TD>
+		<TD class="A">36.14 坪&nbsp;</TD>
+		<TD class="A">16.49萬/坪</TD>
+        <TD class="A">2房 / 2廳 / 2衛&nbsp;</TD>
+        <TD class="A">南    &nbsp;</TD>
+        <TD class="A">3&nbsp;/&nbsp;7</TD>
+        <TD class="A">32.6 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02667&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站雙臨路建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1330 萬&nbsp;</TD>
+        <TD class="A">78.65 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">16.91萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林文哲&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02651&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">三角公園旗艦店面&nbsp;</TD>
+        <TD class="A">台東市新生路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">4280 萬&nbsp;</TD>
+        <TD class="A">62.55 坪&nbsp;</TD>
+		<TD class="A">62.55 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">開放式&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">28.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02590&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">更生路旗艦店面&nbsp;</TD>
+        <TD class="A">台東市更生路&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">9280 萬&nbsp;</TD>
+        <TD class="A">209.3 坪&nbsp;</TD>
+		<TD class="A">198.59 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">2店面開放&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">16.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02589&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">漢中河堤景觀別墅&nbsp;</TD>
+        <TD class="A">台東市漢中街&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">2100 萬&nbsp;</TD>
+        <TD class="A">58.09 坪&nbsp;</TD>
+		<TD class="A">58.09 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 2廳 / 4衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">33.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02478&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市區雙併別墅&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">住宅</TD>
+        <TD class="A">1460 萬&nbsp;</TD>
+        <TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">50 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">3房 / 3廳 / 4衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">預售屋</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">PB02468&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">富岡山海景行館&nbsp;</TD>
+        <TD class="A">台東市松江路一段&nbsp;</TD>
+		<TD class="A">別墅</TD>
+		<TD class="A">農舍</TD>
+        <TD class="A">4260 萬&nbsp;</TD>
+        <TD class="A">158.31 坪&nbsp;</TD>
+		<TD class="A">111.05 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">6房 / 3廳 / 6衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">17.3 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB07456&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">市區休閒小農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">361.1 萬&nbsp;</TD>
+        <TD class="A">120.37 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">2.99萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">&#28201;月香&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB07326&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">近星巴克農建地B&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1888 萬&nbsp;</TD>
+        <TD class="A">1132.17 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">1.66萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB07307&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站大面寬建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">5496 萬&nbsp;</TD>
+        <TD class="A">266.81 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">20.59萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">楊玉鄉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB07207&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">新站大三角窗建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">4757 萬&nbsp;</TD>
+        <TD class="A">281.46 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">16.9萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東    &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林文哲&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06801&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本小美農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">173.4 萬&nbsp;</TD>
+        <TD class="A">298.87 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.58萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">田岱玉&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06699&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">太平路店住&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">330 萬&nbsp;</TD>
+        <TD class="A">25 坪&nbsp;</TD>
+		<TD class="A">25 坪&nbsp;</TD>
+		<TD class="A">13.2萬/坪</TD>
+        <TD class="A">3房 / 2廳 / 1衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;/&nbsp;1+1</TD>
+        <TD class="A">65.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">林志麟&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06619&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本雲南路農建地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">建地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">1880 萬&nbsp;</TD>
+        <TD class="A">350.57 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">5.36萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06580&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本靜謐農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">818 萬&nbsp;</TD>
+        <TD class="A">1143.75 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.71萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06546&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">大地坪農舍&nbsp;</TD>
+        <TD class="A">台東市知本路二段&nbsp;</TD>
+		<TD class="A">其他</TD>
+		<TD class="A">農舍</TD>
+        <TD class="A">3300 萬&nbsp;</TD>
+        <TD class="A">84.28 坪&nbsp;</TD>
+		<TD class="A">83 坪&nbsp;</TD>
+		<TD class="A">39.15萬/坪</TD>
+        <TD class="A">10房 / 2廳 / 10衛&nbsp;</TD>
+        <TD class="A">東北  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;2&nbsp;/&nbsp;2</TD>
+        <TD class="A">14.2 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06547&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">知本優逗農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">734 萬&nbsp;</TD>
+        <TD class="A">769.25 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.95萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西北  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06502&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">開發隊方正農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">715 萬&nbsp;</TD>
+        <TD class="A">955.59 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.74萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06041&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">開發隊美農地&nbsp;</TD>
+        <TD class="A">台東市&nbsp;</TD>
+		<TD class="A">農地</TD>
+		<TD class="A">土地</TD>
+        <TD class="A">880 萬&nbsp;</TD>
+        <TD class="A">1191.24 坪&nbsp;</TD>
+		<TD class="A"> 坪&nbsp;</TD>
+		<TD class="A">0.73萬/坪</TD>
+        <TD class="A">房 / 廳 / 衛&nbsp;</TD>
+        <TD class="A">東南  &nbsp;</TD>
+        <TD class="A">&nbsp;/&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">朱俊南&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB06040&nbsp;</TD>
+        </tr>
+      <TR align="center" bgcolor="#FFFFFF">
+        <TD class="A">中興路起家厝&nbsp;</TD>
+        <TD class="A">台東市中興路二段&nbsp;</TD>
+		<TD class="A">透天</TD>
+		<TD class="A">店面</TD>
+        <TD class="A">1850 萬&nbsp;</TD>
+        <TD class="A">66.51 坪&nbsp;</TD>
+		<TD class="A">64.97 坪&nbsp;</TD>
+		<TD class="A">請洽業務</TD>
+        <TD class="A">4房 / 1廳 / 5衛&nbsp;</TD>
+        <TD class="A">西南  &nbsp;</TD>
+        <TD class="A">1&nbsp;-&nbsp;3&nbsp;/&nbsp;3</TD>
+        <TD class="A">14.8 年</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">無，無&nbsp;</TD>
+        <TD class="A">&nbsp;</TD>
+        <TD class="A">台東四維加盟店&nbsp;</TD>
+        <TD class="A">陳國定&nbsp;</TD>
+        <TD class="A">089-231133        &nbsp;</TD>
+        <TD class="A">LB05215&nbsp;</TD>
+        </tr>
+</table>
+		</td>
+	  </tr>
+	</table></td>
+  </tr>
+  <tr>
+	<td><img src="images/CRMTheme/01/images/icon/d.gif" width="10" height="5" /></td>
+  </tr>
+	
+                                        </table>
+
+</body>
+</html>

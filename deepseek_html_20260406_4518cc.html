@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>富旬商號 | 官方網站</title>
+    <!-- 簡單的樣式：乾淨、專業、響應式 -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #2c3e2f;
+            background-color: #fef9e8;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        /* 導航列 */
+        nav {
+            background-color: #2c5e2a;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.6rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        /* 按鈕 */
+        .btn {
+            display: inline-block;
+            background-color: #d9a13b;
+            color: #2c3e2f;
+            padding: 0.6rem 1.4rem;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #c48a2a;
+            transform: scale(1.02);
+        }
+        /* 各區塊 */
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid #e6ddcf;
+        }
+        .hero {
+            background: linear-gradient(100deg, #e8f0e5 0%, #f6efdf 100%);
+            text-align: center;
+            padding: 5rem 0;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            color: #1e3a1e;
+        }
+        .badge {
+            background-color: #b34e4a;
+            color: white;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .card {
+            background: white;
+            padding: 1.6rem;
+            border-radius: 28px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .map-placeholder {
+            background-color: #e9e2d4;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        footer {
+            background-color: #1e2a1c;
+            color: #cfd8c5;
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 700px) {
+            .nav-links {
+                gap: 1rem;
+                margin-top: 0.5rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <div class="logo">🌾 富旬商號</div>
+        <ul class="nav-links">
+            <li><a href="#about">關於我們</a></li>
+            <li><a href="#info">營業資訊</a></li>
+            <li><a href="#map">位置地圖</a></li>
+            <li><a href="#contact">聯絡</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <!-- 首頁英雄區塊，顯示商店狀態 -->
+    <div class="hero">
+        <div class="container">
+            <div class="badge">⚠️ 已結束營業 · 資料僅供歷史參考</div>
+            <h1>富旬商號</h1>
+            <p>在地信譽老店 · 傳承樸實好味道</p>
+            <a href="#info" class="btn" style="margin-top: 1rem;">查看營業狀態</a>
+        </div>
+    </div>
+
+    <!-- 關於我們 -->
+    <section id="about">
+        <div class="container">
+            <h2>關於富旬</h2>
+            <p>富旬商號曾是本地居民信賴的雜貨與生鮮據點，以親切服務與嚴選商品聞名。本網站為官方資訊頁面，記錄商號歷史、營業時段與聯絡方式。雖然目前已結束營業，但我們仍感謝舊雨新知的支持。</p>
+            <p style="margin-top: 0.8rem;">🌱 理念：誠信、旬味、社區共好。</p>
+        </div>
+    </section>
+
+    <!-- 營業資訊 (根據地圖資料) -->
+    <section id="info">
+        <div class="container">
+            <h2>📋 營業資訊</h2>
+            <div class="info-grid">
+                <div class="card">
+                    <h3>🕒 最後營業時間</h3>
+                    <p><strong>週二至週日</strong><br>08:00 – 22:00</p>
+                    <small>（依據Google Maps紀錄，實際狀態已結束）</small>
+                </div>
+                <div class="card">
+                    <h3>📅 狀態</h3>
+                    <p><span style="color:#b34e4a; font-weight:bold;">已結束營業</span><br>此為歷史資訊頁面</p>
+                </div>
+                <div class="card">
+                    <h3>🏷️ 類別</h3>
+                    <p>地方商號 / 零售 / 社區服務</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地圖與位置 (嵌入您提供的 Google Maps 連結) -->
+    <section id="map">
+        <div class="container">
+            <h2>📍 據點地圖</h2>
+            <p>點擊下方按鈕可開啟 Google 地圖，查看實際位置與街景。</p>
+            <div class="map-placeholder">
+                <p>🗺️ <strong>富旬商號 位置</strong><br>（依據Google地圖資料）</p>
+                <!-- 直接使用您提供的 Google Maps 短連結作為按鈕，引導用戶前往地圖 -->
+                <a href="https://maps.app.goo.gl/r5vvTYTmP7eNNqM7" target="_blank" rel="noopener noreferrer" class="btn" style="background-color: #4285F4; color: white; margin-top: 1rem;">📱 在 Google 地圖中開啟</a>
+                <p style="margin-top: 1.5rem; font-size: 0.85rem;">※ 地圖資料由 Google 提供，可能包含即時狀態更新。</p>
+            </div>
+            <!-- 也可額外顯示靜態嵌入地圖（需 Google Maps API），但為了簡單合規，直接用連結更穩妥 -->
+        </div>
+    </section>
+
+    <!-- 聯絡方式 / 社群 (範例，需要您自行補充) -->
+    <section id="contact">
+        <div class="container">
+            <h2>📞 聯絡與紀錄</h2>
+            <div class="info-grid">
+                <div class="card">
+                    <h3>📧 電子郵件</h3>
+                    <p>service@fuxun.com.tw (範例)</p>
+                    <small>歷史聯繫方式，可能已失效</small>
+                </div>
+                <div class="card">
+                    <h3>📞 電話</h3>
+                    <p>+886 2 1234 5678 (範例)</p>
+                </div>
+                <div class="card">
+                    <h3>📢 官方公告</h3>
+                    <p>感謝鄉親多年愛護，本頁面為官網存檔。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 富旬商號 官方資訊頁 · 本網站依據公開地圖資訊建立，僅供參考。</p>
+        <p>原始地圖位置：<a href="https://maps.app.goo.gl/r5vvTYTmP7eNNqM7" target="_blank" style="color:#d9a13b;">Google Maps 連結</a></p>
+    </div>
+</footer>
+
+</body>
+</html>
